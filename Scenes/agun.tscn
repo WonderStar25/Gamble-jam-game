@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bdb28vsd5cjdi"]
+
+[ext_resource type="Texture2D" uid="uid://chkyc2scpf2sd" path="res://Assets/Characters/ace_gun.png" id="1_h4qqu"]
+[ext_resource type="Texture2D" uid="uid://c6ignv62e7hlj" path="res://Assets/Characters/ace_sniper_gun.png" id="2_d31uy"]
+[ext_resource type="Script" uid="uid://c1o1vkw8363iw" path="res://Scripts/ace_gun.gd" id="2_h4qqu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_h4qqu")
+}],
+"loop": 1,
+"name": &"ace_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_d31uy")
+}],
+"loop": 1,
+"name": &"ace_sniper_idle",
+"speed": 5.0
+}]
+
+[node name="AGun" type="AnimatedSprite2D" unique_id=781317845]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"ace_sniper_idle"
+script = ExtResource("2_h4qqu")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=54639559]
+position = Vector2(114, 0)

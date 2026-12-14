@@ -1,0 +1,458 @@
+[gd_scene format=3 uid="uid://c3pry70gotxta"]
+
+[ext_resource type="PackedScene" uid="uid://0sph67ssx4g8" path="res://Scenes/player.tscn" id="1_f1fj1"]
+[ext_resource type="Script" uid="uid://by6uj4bhfe1pb" path="res://Scripts/battleground.gd" id="1_feb75"]
+[ext_resource type="Texture2D" uid="uid://duse7605nyv2y" path="res://Assets/UI/Battle Ui/ground.png" id="2_lqmqn"]
+[ext_resource type="Texture2D" uid="uid://cx32ya3wxekpy" path="res://Assets/UI/Battle Ui/health_bar2.png" id="3_tm03c"]
+[ext_resource type="Script" uid="uid://bggy7jlrry4h1" path="res://Scripts/control.gd" id="4_4bnjm"]
+[ext_resource type="Texture2D" uid="uid://c3lm41fec3tb0" path="res://Assets/UI/Battle Ui/health_bar.png" id="4_feb75"]
+[ext_resource type="Script" uid="uid://cw6fhxfinar05" path="res://Scripts/health_bar.gd" id="5_fewcv"]
+[ext_resource type="Script" uid="uid://cgh4vaipwuvxt" path="res://Scripts/progress_bar.gd" id="7_fewcv"]
+[ext_resource type="Script" uid="uid://bh8bxwb7lvuhk" path="res://Scripts/label.gd" id="8_hekp8"]
+[ext_resource type="Script" uid="uid://46ij5cqlfmin" path="res://Scripts/pause.gd" id="10_lqmqn"]
+[ext_resource type="Script" uid="uid://diws15s2088se" path="res://Scripts/death_screen.gd" id="10_oq5un"]
+[ext_resource type="Script" uid="uid://buyk63qgskenk" path="res://Scripts/settings_menu.gd" id="11_0e5ce"]
+[ext_resource type="Script" uid="uid://ev0mwkpdg5bi" path="res://Scripts/h_slider.gd" id="12_0vdcw"]
+[ext_resource type="AudioStream" uid="uid://bvfxkrhl2nb8i" path="res://Assets/SFX/Sounds/laugh.wav" id="14_0vdcw"]
+[ext_resource type="FontFile" uid="uid://cmh62ah8pkfdn" path="res://Assets/UI/Other Ui/annyantroman/toroman.ttf" id="14_jla1r"]
+[ext_resource type="AudioStream" uid="uid://kycuuovyamkh" path="res://Assets/SFX/Sounds/explosion.wav" id="15_h1q7t"]
+[ext_resource type="AudioStream" uid="uid://ddpnmjsy1004s" path="res://Assets/SFX/Music/battle_theme.wav" id="15_llc7a"]
+[ext_resource type="AudioStream" uid="uid://beny5dwuu1f0j" path="res://Assets/SFX/Sounds/shot.wav" id="16_h1q7t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sv70q"]
+bg_color = Color(0.004019165, 0.004019165, 0.004019165, 0.39215687)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cp0ys"]
+bg_color = Color(0, 0, 0, 0.78431374)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n45e2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yhxw7"]
+bg_color = Color(0.003921569, 0.003921569, 0.003921569, 0.78431374)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4bnjm"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uh0sm"]
+bg_color = Color(0.80784315, 0, 0.20392157, 0.7490196)
+
+[node name="Battleground" type="Node2D" unique_id=475998043]
+script = ExtResource("1_feb75")
+
+[node name="Ground" type="TextureRect" parent="." unique_id=537637029]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1500.0
+offset_top = -1500.0
+offset_right = 1500.0
+offset_bottom = 1500.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_lqmqn")
+
+[node name="Player" parent="." unique_id=741351656 instance=ExtResource("1_f1fj1")]
+collision_mask = 9
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1724170081]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=405886115]
+process_mode = 3
+layout_mode = 3
+anchor_top = 0.006
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -4.32
+script = ExtResource("4_4bnjm")
+metadata/_edit_use_anchors_ = true
+
+[node name="Health_bar" type="TextureProgressBar" parent="CanvasLayer/Control" unique_id=776966274]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -100.0
+offset_right = 310.0
+grow_vertical = 0
+max_value = 6.0
+value = 6.0
+nine_patch_stretch = true
+texture_under = ExtResource("3_tm03c")
+texture_progress = ExtResource("4_feb75")
+script = ExtResource("5_fewcv")
+
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer/Control" unique_id=1737941046]
+process_mode = 3
+layout_mode = 0
+offset_left = 380.0
+offset_top = 654.0
+offset_right = 967.0
+offset_bottom = 681.0
+script = ExtResource("7_fewcv")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control" unique_id=1342492348]
+process_mode = 3
+layout_mode = 0
+offset_left = 1002.0
+offset_top = 625.0
+offset_right = 1267.0
+offset_bottom = 720.0
+theme_override_fonts/font = ExtResource("14_jla1r")
+theme_override_font_sizes/font_size = 69
+text = "WAVE 1"
+script = ExtResource("8_hekp8")
+
+[node name="Pause_menu" type="Panel" parent="CanvasLayer/Control" unique_id=853093080]
+process_mode = 2
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sv70q")
+
+[node name="Pause" type="Panel" parent="CanvasLayer/Control/Pause_menu" unique_id=567009023]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -354.0
+offset_top = -200.0
+offset_right = 354.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp0ys")
+script = ExtResource("10_lqmqn")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/Pause_menu/Pause" unique_id=939579938]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -263.0
+offset_top = -184.0
+offset_right = 263.0
+offset_bottom = -94.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 65
+text = "GAME IS PAUSED"
+
+[node name="Button" type="Button" parent="CanvasLayer/Control/Pause_menu/Pause" unique_id=173124546]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -233.0
+offset_top = -59.0
+offset_right = 233.0
+offset_bottom = 17.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "SETTINGS"
+
+[node name="Button2" type="Button" parent="CanvasLayer/Control/Pause_menu/Pause" unique_id=637939980]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -233.0
+offset_top = 46.0
+offset_right = 233.0
+offset_bottom = 122.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 51
+text = "BACK TO MENU"
+
+[node name="Label2" type="Label" parent="CanvasLayer/Control/Pause_menu/Pause" unique_id=912156392]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -101.0
+offset_top = 145.0
+offset_right = 101.0
+offset_bottom = 168.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 25
+text = "( progress wont be saved )"
+
+[node name="Button3" type="Button" parent="CanvasLayer/Control/Pause_menu/Pause" unique_id=2069412373]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 340.0
+offset_right = 160.0
+offset_bottom = 383.0
+text = "UNPAUSE
+"
+
+[node name="Settings_menu" type="Panel" parent="CanvasLayer/Control/Pause_menu" unique_id=1262660230]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_n45e2")
+script = ExtResource("11_0e5ce")
+
+[node name="Settings" type="Panel" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=354461350]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -318.0
+offset_top = -220.5
+offset_right = 318.0
+offset_bottom = 220.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_yhxw7")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=918272818]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -245.0
+offset_top = -217.0
+offset_right = 245.0
+offset_bottom = -129.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "SETTINGS MENU"
+
+[node name="Label2" type="Label" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=1822850196]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 245.5
+offset_right = 472.0
+offset_bottom = 287.5
+theme_override_font_sizes/font_size = 30
+text = "MASTER"
+
+[node name="Label3" type="Label" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=770623139]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 317.5
+offset_right = 450.0
+offset_bottom = 359.5
+theme_override_font_sizes/font_size = 30
+text = "MUSIC"
+
+[node name="Label4" type="Label" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=2146217350]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 389.0
+offset_right = 479.0
+offset_bottom = 431.0
+theme_override_font_sizes/font_size = 30
+text = "SOUNDS"
+
+[node name="Label5" type="Label" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=414099789]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 461.0
+offset_right = 538.0
+offset_bottom = 503.0
+theme_override_font_sizes/font_size = 30
+text = "FULLSCREEN"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=898803705]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 461.5
+offset_right = 865.0
+offset_bottom = 485.5
+scale = Vector2(2, 2)
+
+[node name="Button" type="Button" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=927126403]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -143.0
+offset_top = 172.0
+offset_right = 144.0
+offset_bottom = 211.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "BACK"
+
+[node name="HSlider" type="HSlider" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=2129989605]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 257.0
+offset_right = 898.0
+offset_bottom = 282.0
+max_value = 1.0
+step = 0.01
+value = 0.6
+script = ExtResource("12_0vdcw")
+audio_bus_name = "Master"
+
+[node name="HSlider2" type="HSlider" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=1515399134]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 330.0
+offset_right = 898.0
+offset_bottom = 355.0
+max_value = 1.0
+step = 0.01
+value = 0.5
+script = ExtResource("12_0vdcw")
+audio_bus_name = "Music"
+
+[node name="HSlider3" type="HSlider" parent="CanvasLayer/Control/Pause_menu/Settings_menu" unique_id=295974928]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 400.0
+offset_right = 898.0
+offset_bottom = 425.0
+max_value = 1.0
+step = 0.01
+value = 0.5
+script = ExtResource("12_0vdcw")
+audio_bus_name = "Sounds"
+
+[node name="Death_screen" type="Panel" parent="CanvasLayer/Control" unique_id=2067588905]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_4bnjm")
+script = ExtResource("10_oq5un")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/Death_screen" unique_id=1983038912]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -219.0
+offset_right = 401.0
+offset_bottom = -131.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("14_jla1r")
+theme_override_font_sizes/font_size = 64
+text = "YOU JUST LOST THE GAME"
+
+[node name="Button" type="Button" parent="CanvasLayer/Control/Death_screen" unique_id=1430706508]
+layout_mode = 0
+offset_left = 419.0
+offset_top = 360.0
+offset_right = 829.0
+offset_bottom = 480.0
+theme_override_font_sizes/font_size = 46
+text = "TRY AGAIN?"
+
+[node name="Button2" type="Button" parent="CanvasLayer/Control/Death_screen" unique_id=1220339446]
+layout_mode = 0
+offset_left = 419.0
+offset_top = 514.0
+offset_right = 829.0
+offset_bottom = 634.0
+theme_override_font_sizes/font_size = 46
+text = "BACK TO MENU"
+
+[node name="Marker2D" type="Marker2D" parent="CanvasLayer/Control" unique_id=419285011]
+position = Vector2(265, 772)
+
+[node name="Marker2D2" type="Marker2D" parent="CanvasLayer/Control" unique_id=514698727]
+position = Vector2(649, 772)
+
+[node name="Marker2D3" type="Marker2D" parent="CanvasLayer/Control" unique_id=399089373]
+position = Vector2(990, 772)
+
+[node name="Alert" type="Panel" parent="CanvasLayer/Control" unique_id=1130639925]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_uh0sm")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/Alert" unique_id=1492018653]
+modulate = Color(1, 1, 1, 0.7490196)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -301.5
+offset_top = -59.0
+offset_right = 301.5
+offset_bottom = 59.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 100
+text = "!!! WARNING !!!"
+
+[node name="Laugh" type="AudioStreamPlayer" parent="." unique_id=9650952]
+process_mode = 3
+stream = ExtResource("14_0vdcw")
+bus = &"Sounds"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1147622240]
+process_mode = 3
+stream = ExtResource("15_llc7a")
+volume_db = -30.0
+autoplay = true
+
+[node name="Boom" type="AudioStreamPlayer" parent="." unique_id=1943612282]
+stream = ExtResource("15_h1q7t")
+max_polyphony = 10
+bus = &"Sounds"
+
+[node name="Shot" type="AudioStreamPlayer" parent="." unique_id=82048320]
+stream = ExtResource("16_h1q7t")
+volume_db = -30.0
+max_polyphony = 10
+
+[connection signal="button_up" from="CanvasLayer/Control/Pause_menu/Pause/Button" to="CanvasLayer/Control/Pause_menu/Pause" method="_on_button_button_up"]
+[connection signal="button_up" from="CanvasLayer/Control/Pause_menu/Pause/Button2" to="CanvasLayer/Control/Pause_menu/Pause" method="_on_button_2_button_up"]
+[connection signal="button_up" from="CanvasLayer/Control/Pause_menu/Pause/Button3" to="CanvasLayer/Control/Pause_menu/Pause" method="_on_button_3_button_up"]
+[connection signal="toggled" from="CanvasLayer/Control/Pause_menu/Settings_menu/CheckButton" to="CanvasLayer/Control/Pause_menu/Settings_menu" method="_on_check_button_toggled"]
+[connection signal="button_up" from="CanvasLayer/Control/Pause_menu/Settings_menu/Button" to="CanvasLayer/Control/Pause_menu/Settings_menu" method="_on_button_button_up"]
+[connection signal="value_changed" from="CanvasLayer/Control/Pause_menu/Settings_menu/HSlider" to="CanvasLayer/Control/Pause_menu/Settings_menu/HSlider" method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="CanvasLayer/Control/Pause_menu/Settings_menu/HSlider2" to="CanvasLayer/Control/Pause_menu/Settings_menu/HSlider2" method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="CanvasLayer/Control/Pause_menu/Settings_menu/HSlider3" to="CanvasLayer/Control/Pause_menu/Settings_menu/HSlider3" method="_on_h_slider_value_changed"]
+[connection signal="button_up" from="CanvasLayer/Control/Death_screen/Button" to="CanvasLayer/Control/Death_screen" method="_on_button_button_up"]
+[connection signal="button_up" from="CanvasLayer/Control/Death_screen/Button2" to="CanvasLayer/Control/Death_screen" method="_on_button_2_button_up"]

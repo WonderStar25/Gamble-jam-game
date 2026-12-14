@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://b5hnw8rm48ls"]
+
+[ext_resource type="Script" uid="uid://cjx67y58loi0d" path="res://Scripts/enemy_template.gd" id="1_bbbcd"]
+[ext_resource type="Texture2D" uid="uid://btqnofr7vfahk" path="res://Assets/Characters/spritesheet.png" id="2_t0lon"]
+[ext_resource type="Texture2D" uid="uid://cx32ya3wxekpy" path="res://Assets/UI/Battle Ui/Health_bar2.png" id="3_673o7"]
+[ext_resource type="Texture2D" uid="uid://c3lm41fec3tb0" path="res://Assets/UI/Battle Ui/Health_bar.png" id="4_w6kd2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_287tu"]
+atlas = ExtResource("2_t0lon")
+region = Rect2(0, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0830c"]
+atlas = ExtResource("2_t0lon")
+region = Rect2(0, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ghaa6"]
+atlas = ExtResource("2_t0lon")
+region = Rect2(640, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1dp5w"]
+atlas = ExtResource("2_t0lon")
+region = Rect2(1280, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_auwsv"]
+atlas = ExtResource("2_t0lon")
+region = Rect2(1920, 0, 640, 640)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_287tu")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0830c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ghaa6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1dp5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_auwsv")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 7.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(77, 125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ghaa6"]
+size = Vector2(17.11111, 27.777779)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=741351656]
+scale = Vector2(0.8, 0.8)
+collision_layer = 8
+motion_mode = 1
+script = ExtResource("1_bbbcd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=800545178]
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"idle"
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1572654892]
+collision_layer = 8
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1733331596]
+position = Vector2(2.5, 2.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=2026312455]
+visible = false
+offset_left = -51.0
+offset_top = -94.0
+offset_right = 59.0
+offset_bottom = -67.0
+max_value = 3.0
+value = 3.0
+nine_patch_stretch = true
+texture_under = ExtResource("3_673o7")
+texture_progress = ExtResource("4_w6kd2")
+
+[node name="Collisions" type="CollisionShape2D" parent="." unique_id=74350414]
+position = Vector2(2.5, 2.500002)
+scale = Vector2(4.5, 4.5)
+shape = SubResource("RectangleShape2D_ghaa6")

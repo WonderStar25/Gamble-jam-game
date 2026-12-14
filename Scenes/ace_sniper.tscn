@@ -1,0 +1,202 @@
+[gd_scene format=3 uid="uid://csej6f7frwf7a"]
+
+[ext_resource type="Script" uid="uid://irfg0pvtkut7" path="res://Scripts/enemy.gd" id="1_gh3qj"]
+[ext_resource type="Texture2D" uid="uid://bk50rgulqh651" path="res://Assets/Characters/ace_sniper_walk.png" id="2_thpek"]
+[ext_resource type="Texture2D" uid="uid://cx32ya3wxekpy" path="res://Assets/UI/Battle Ui/health_bar2.png" id="3_j8k5a"]
+[ext_resource type="Texture2D" uid="uid://b0xa5u6b14xko" path="res://Assets/Characters/spritesheet_spawn.png" id="3_thpek"]
+[ext_resource type="Texture2D" uid="uid://c3lm41fec3tb0" path="res://Assets/UI/Battle Ui/health_bar.png" id="4_wm0vw"]
+[ext_resource type="PackedScene" uid="uid://bdb28vsd5cjdi" path="res://Scenes/agun.tscn" id="5_pxors"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_udvx2"]
+atlas = ExtResource("2_thpek")
+region = Rect2(0, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j8k5a"]
+atlas = ExtResource("3_thpek")
+region = Rect2(0, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wm0vw"]
+atlas = ExtResource("3_thpek")
+region = Rect2(640, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxors"]
+atlas = ExtResource("3_thpek")
+region = Rect2(1280, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c5ah5"]
+atlas = ExtResource("3_thpek")
+region = Rect2(1920, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hk2ly"]
+atlas = ExtResource("3_thpek")
+region = Rect2(0, 640, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sd4k7"]
+atlas = ExtResource("3_thpek")
+region = Rect2(640, 640, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iaovk"]
+atlas = ExtResource("3_thpek")
+region = Rect2(1280, 640, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52yui"]
+atlas = ExtResource("3_thpek")
+region = Rect2(1920, 640, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aerec"]
+atlas = ExtResource("3_thpek")
+region = Rect2(0, 1280, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vhmq0"]
+atlas = ExtResource("3_thpek")
+region = Rect2(640, 1280, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l0lfl"]
+atlas = ExtResource("3_thpek")
+region = Rect2(1280, 1280, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rbc6"]
+atlas = ExtResource("3_thpek")
+region = Rect2(1920, 1280, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8l08b"]
+atlas = ExtResource("3_thpek")
+region = Rect2(0, 1920, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmyiy"]
+atlas = ExtResource("2_thpek")
+region = Rect2(0, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqhxk"]
+atlas = ExtResource("2_thpek")
+region = Rect2(640, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygvdu"]
+atlas = ExtResource("2_thpek")
+region = Rect2(1280, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p154u"]
+atlas = ExtResource("2_thpek")
+region = Rect2(1920, 0, 640, 640)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_udvx2")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j8k5a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wm0vw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxors")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c5ah5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hk2ly")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sd4k7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iaovk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52yui")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aerec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vhmq0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l0lfl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rbc6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8l08b")
+}],
+"loop": 0,
+"name": &"spawn",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmyiy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nqhxk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygvdu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p154u")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(77, 125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ghaa6"]
+size = Vector2(17.11111, 27.777779)
+
+[node name="Ace_sniper" type="CharacterBody2D" unique_id=741351656]
+scale = Vector2(0.8, 0.8)
+collision_layer = 8
+motion_mode = 1
+script = ExtResource("1_gh3qj")
+ace = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=800545178]
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"walk"
+frame_progress = 0.6021239
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1572654892]
+collision_layer = 8
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1733331596]
+position = Vector2(2.5, 2.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=2026312455]
+visible = false
+offset_left = -51.0
+offset_top = -94.0
+offset_right = 59.0
+offset_bottom = -67.0
+max_value = 10.0
+value = 3.0
+nine_patch_stretch = true
+texture_under = ExtResource("3_j8k5a")
+texture_progress = ExtResource("4_wm0vw")
+
+[node name="Collisions" type="CollisionShape2D" parent="." unique_id=74350414]
+position = Vector2(2.5, 2.500002)
+scale = Vector2(4.5, 4.5)
+shape = SubResource("RectangleShape2D_ghaa6")
+
+[node name="AGun" parent="." unique_id=781317845 instance=ExtResource("5_pxors")]
+visible = false
+position = Vector2(63.749992, 0)
+scale = Vector2(0.25, 0.25)
+fire_rate = 3.0

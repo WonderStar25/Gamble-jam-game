@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://hrwi5mkjk51e"]
+
+[ext_resource type="Texture2D" uid="uid://dx6sl1eglnr48" path="res://Assets/Characters/Gun_hero.png" id="1_oqrbh"]
+[ext_resource type="Script" uid="uid://bvjrs31y45xeo" path="res://Scripts/gun.gd" id="2_oqrbh"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_oqrbh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Gun" type="AnimatedSprite2D" unique_id=1687894975]
+position = Vector2(-2.9516563, 5)
+scale = Vector2(0.94830275, 0.9489796)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+offset = Vector2(106.405, 0)
+flip_h = true
+script = ExtResource("2_oqrbh")
+fire_rate = 0.01
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1499704110]
+position = Vector2(229.83342, -60.064514)
+
+[node name="Marker2D2" type="Marker2D" parent="." unique_id=521475019]
+position = Vector2(229.83342, 62.17204)
+
+[node name="Marker2D3" type="Marker2D" parent="." unique_id=441636047]
+position = Vector2(229.83342, 2.1075268)

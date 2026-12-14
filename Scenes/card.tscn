@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://b3l1x6gh8tfln"]
+
+[ext_resource type="Texture2D" uid="uid://ccc8tijigoipi" path="res://Assets/UI/Battle Ui/card_bullet_speed.png" id="1_u5wvb"]
+[ext_resource type="Script" uid="uid://lcvvvyqtmsjj" path="res://Scripts/card.gd" id="2_brehn"]
+[ext_resource type="Texture2D" uid="uid://raaev0yt7oa2" path="res://Assets/UI/Battle Ui/card_damage.png" id="2_mm04k"]
+[ext_resource type="Texture2D" uid="uid://7f38m6n2san5" path="res://Assets/UI/Battle Ui/card_double.png" id="3_yvxpl"]
+[ext_resource type="Texture2D" uid="uid://khgousd3knyg" path="res://Assets/UI/Battle Ui/card_firerate.png" id="4_uf1hq"]
+[ext_resource type="Texture2D" uid="uid://qukosfc5r471" path="res://Assets/UI/Battle Ui/card_health.png" id="5_sj14m"]
+[ext_resource type="Texture2D" uid="uid://84t1ehb72o8w" path="res://Assets/UI/Battle Ui/card_size.png" id="6_pyy63"]
+[ext_resource type="Texture2D" uid="uid://bd831gok47lry" path="res://Assets/UI/Battle Ui/card_speed.png" id="7_3b2om"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_eumee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_u5wvb")
+}],
+"loop": 1,
+"name": &"bullet_speed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_mm04k")
+}],
+"loop": 1,
+"name": &"damage",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_yvxpl")
+}],
+"loop": 1,
+"name": &"double",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_uf1hq")
+}],
+"loop": 1,
+"name": &"firerate",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_sj14m")
+}],
+"loop": 1,
+"name": &"health",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_pyy63")
+}],
+"loop": 1,
+"name": &"size",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_3b2om")
+}],
+"loop": 1,
+"name": &"speed",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e6po8"]
+size = Vector2(561.42883, 771.42896)
+
+[node name="Card" type="AnimatedSprite2D" unique_id=1996870909]
+process_mode = 3
+scale = Vector2(0.45, 0.45)
+sprite_frames = SubResource("SpriteFrames_eumee")
+animation = &"speed"
+script = ExtResource("2_brehn")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=577642818]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=450497262]
+position = Vector2(-3.571439, 1.4285986)
+scale = Vector2(0.9999994, 0.9999994)
+shape = SubResource("RectangleShape2D_e6po8")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://83yep7llrpe0"]
+
+[ext_resource type="Script" uid="uid://45fbfg1ukhpi" path="res://Scripts/ground_slam.gd" id="1_rctms"]
+[ext_resource type="Texture2D" uid="uid://bnf6fdam0h1if" path="res://Assets/Characters/Ground_attack.png" id="2_2o6ak"]
+
+[node name="ground_slam" type="CharacterBody2D" unique_id=440716286]
+scale = Vector2(0.8, 0.8)
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1_rctms")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1189086463]
+texture = ExtResource("2_2o6ak")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1662491143]
+position = Vector2(11.666666, 0)
+polygon = PackedVector2Array(-86.66666, -266.24997, -35.416664, -307.49997, 28.333332, -229.99998, 76.666664, -133.33333, 93.33333, -15, 83.33333, 100, 20.833332, 219.99998, -26.666664, 288.74997, -142.91666, 186.24998, -117.91666, 21.249998, -124.16666, -143.74998, -144.16666, -206.24998)

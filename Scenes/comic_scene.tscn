@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://dq7tnk3t7313c"]
+
+[ext_resource type="Texture2D" uid="uid://b5rl8bdj7empc" path="res://Assets/Backgrounds/comic.png" id="1_25cc5"]
+[ext_resource type="Script" uid="uid://dxj5dakw66c4j" path="res://Scripts/comic_scene.gd" id="1_hmkab"]
+
+[node name="Comic_scene" type="Control" unique_id=1301058642]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hmkab")
+
+[node name="Comic" type="TextureRect" parent="." unique_id=470137338]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 720.0
+offset_bottom = 405.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.64, 0.64)
+texture = ExtResource("1_25cc5")
+stretch_mode = 6
+
+[node name="Polygon2D1" type="Polygon2D" parent="." unique_id=636619942]
+position = Vector2(219.32114, 128.05232)
+scale = Vector2(0.66760564, 0.62696916)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(368, -180, 366, -34, 359, 50, 364, 139, 364, 195, 346.75153, 258.30246, 220.7785, 230.85358, 111, 207, -35, 172, -166, 170, -266, 192, -341, 223, -342, -208, 366, -217)
+
+[node name="Polygon2D2" type="Polygon2D" parent="." unique_id=752731129]
+position = Vector2(209.00002, 125.77055)
+scale = Vector2(0.67940557, 0.6574174)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(373, -201, 366, 137, 523, 153, 611, 161, 675, 154, 753, 127, 790, 112, 809, 59, 822, -11, 837, -102, 836, -205)
+
+[node name="Polygon2D3" type="Polygon2D" parent="." unique_id=161578518]
+position = Vector2(211.91708, 123)
+scale = Vector2(0.67138207, 0.6885246)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(835, -194, 835, -151, 836, -95, 827, -47, 815, 3, 802, 66, 784, 107, 875, 100, 977, 102, 1031, 104, 1101, 118, 1157, 132, 1213, 143, 1233, 154, 1243, 134, 1255, 94, 1272, -6, 1282, -107, 1290, -212)
+
+[node name="Polygon2D4" type="Polygon2D" parent="." unique_id=1826430912]
+position = Vector2(134.66159, 117)
+scale = Vector2(0.72901887, 0.6923077)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(1287, -194, 1287, -137, 1280, -79, 1264, -22, 1265, 30, 1257, 77, 1243, 114, 1235, 141, 1307, 152, 1409, 169, 1445, 172, 1518, 177, 1588, 175, 1610, 172, 1614, -226)
+
+[node name="Polygon2D5" type="Polygon2D" parent="." unique_id=536547421]
+position = Vector2(220.13838, 109.999985)
+scale = Vector2(0.72767854, 0.6972477)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-326, 213, -237, 187, -167, 173, -106, 169, -32, 175, 37, 185, 105, 198, 107, 218, 96, 298, 90, 363, 72, 426, -35, 420.23172, -72, 419.23477, -33, 496, -141, 464, -341, 426)
+
+[node name="Polygon2D6" type="Polygon2D" parent="." unique_id=1965786503]
+position = Vector2(210.35979, 112.20823)
+scale = Vector2(0.672118, 0.6887872)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(375.8867, 149.2359, 353, 248, 102, 200, 70, 423, -66, 419, -44, 499, 1, 507, 53, 513, 351, 514, 671, 518, 772, 494, 790, 400, 804.3828, 118.74753, 579.72, 166.6578)
+
+[node name="Polygon2D7" type="Polygon2D" parent="." unique_id=472524759]
+position = Vector2(193.96829, 120.93888)
+scale = Vector2(0.6862234, 0.6672841)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(1297, 152, 1188, 132, 1055, 106, 936, 99, 838, 99, 812, 105, 807, 161, 798, 216, 799, 254, 797, 304, 794, 349, 790, 388, 785, 426, 777, 453, 768, 478, 751, 498, 745, 510, 768, 514, 800, 503, 834, 498, 878, 490, 917, 490, 957, 492, 998, 486, 1047, 485, 1092, 480, 1136, 471, 1213, 459, 1263, 449, 1089, 228, 1095, 216, 1287, 164)
+
+[node name="Polygon2D8" type="Polygon2D" parent="." unique_id=2004569095]
+position = Vector2(194.3325, 112.84826)
+scale = Vector2(0.678875, 0.69900507)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(1607, 171, 1552, 173, 1484, 173, 1417, 168, 1351, 161, 1314, 152, 1287, 149, 1274, 158, 1251, 171, 1216, 177, 1178, 184, 1147, 193, 1114, 205, 1093, 215, 1082, 224, 1106, 256, 1261, 448, 1248, 455, 1261, 468, 1364, 508, 1455, 535, 1489, 541, 1513, 534, 1611, 551, 1608.866, 348.25647)
+
+[node name="Polygon2D9" type="Polygon2D" parent="." unique_id=414343322]
+position = Vector2(213.14474, 123.776924)
+scale = Vector2(0.67105263, 0.65939975)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-329, 428, -232, 442, -172, 451, -64, 486, -2, 505, 89, 507, 252, 512, 347, 516, 328, 554, 317, 584, 307, 609, 303, 645, 308, 713, 315, 760, 324, 798, 328, 842, 326, 871, 315, 887, 305, 899, 275, 929, -337, 911)
+
+[node name="Polygon2D10" type="Polygon2D" parent="." unique_id=809762755]
+position = Vector2(201.13953, 120.15581)
+scale = Vector2(0.6777995, 0.6624523)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(351, 509, 592, 515, 695, 512, 754, 492, 982, 480, 1133, 466, 1239, 453, 1245, 461, 1140, 549, 1090, 615, 1055, 684, 1044, 721, 1055, 754, 1086, 811, 1138, 907, 781.0652, 906.5745, 299, 906, 320, 870, 329, 834, 320, 792, 309, 741, 302, 700, 296, 662, 300, 621, 314, 587, 330, 543)
+
+[node name="Polygon2D11" type="Polygon2D" parent="." unique_id=204662279]
+position = Vector2(173.95279, 125)
+scale = Vector2(0.6941178, 0.6493776)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(1612, 554, 1514, 536, 1465, 536, 1415, 524, 1348, 500, 1290, 478, 1248, 458, 1215, 479, 1156, 530, 1116, 564, 1096, 603, 1065, 661, 1046, 708, 1047, 743, 1154, 940, 1641, 930)
+
+[node name="Label" type="Label" parent="." unique_id=267593239]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 10.0
+offset_right = 311.0
+offset_bottom = 65.0
+theme_override_font_sizes/font_size = 40
+text = "( PRESS ENTER )"

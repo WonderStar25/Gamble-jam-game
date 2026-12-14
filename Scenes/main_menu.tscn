@@ -1,0 +1,305 @@
+[gd_scene format=3 uid="uid://b8jpdcx24ye4k"]
+
+[ext_resource type="Script" uid="uid://dj5yc2v752sxr" path="res://Scripts/main_menu.gd" id="1_ce3w2"]
+[ext_resource type="Texture2D" uid="uid://d1e6clfd65lr5" path="res://Assets/Backgrounds/main_menu.png" id="2_opfnp"]
+[ext_resource type="FontFile" uid="uid://cmh62ah8pkfdn" path="res://Assets/UI/Other Ui/annyantroman/toroman.ttf" id="3_cp0ys"]
+[ext_resource type="Script" uid="uid://buyk63qgskenk" path="res://Scripts/settings_menu.gd" id="3_n45e2"]
+[ext_resource type="Script" uid="uid://ev0mwkpdg5bi" path="res://Scripts/h_slider.gd" id="4_ce3w2"]
+[ext_resource type="AudioStream" uid="uid://cybbenb7llhx7" path="res://Assets/SFX/Music/main_menu.wav" id="5_n45e2"]
+[ext_resource type="AudioStream" uid="uid://ts31hh0npdlo" path="res://Assets/SFX/Sounds/button_select.mp3" id="6_opfnp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_msips"]
+bg_color = Color(0.003921569, 0.003921569, 0.003921569, 0.27450982)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cp0ys"]
+bg_color = Color(0.004019165, 0.004019165, 0.004019165, 0.78431374)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dr3pg"]
+bg_color = Color(0.004019165, 0.004019165, 0.004019165, 0.8627451)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oq5un"]
+bg_color = Color(0.003921569, 0.003921569, 0.003921569, 0.39215687)
+
+[node name="Main_menu" type="Control" unique_id=1328541465]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ce3w2")
+
+[node name="Background" type="TextureRect" parent="." unique_id=843478514]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -642.0
+offset_top = -359.5
+offset_right = 642.0
+offset_bottom = 359.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_opfnp")
+
+[node name="Panel" type="Panel" parent="Background" unique_id=819494930]
+layout_mode = 0
+offset_left = 816.0
+offset_top = -2.0
+offset_right = 1281.0
+offset_bottom = 286.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_msips")
+
+[node name="Title" type="Label" parent="Background" unique_id=1553872447]
+layout_mode = 0
+offset_left = 823.0
+offset_top = 4.0
+offset_right = 1286.0
+offset_bottom = 277.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_cp0ys")
+theme_override_font_sizes/font_size = 42
+text = "AN EXHILARATING 
+GAMBLING REVENGE 
+ADVENTURE IN A 
+LAVISH CASINO 
+AGAINST AN EVIL
+ FRAUD JOKER..."
+
+[node name="Play" type="Button" parent="Background" unique_id=1265469927]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 414.5
+offset_right = 353.0
+offset_bottom = 497.5
+theme_override_font_sizes/font_size = 54
+theme_override_styles/normal = SubResource("StyleBoxFlat_cp0ys")
+text = "PLAY"
+
+[node name="Options" type="Button" parent="Background" unique_id=394321469]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 512.5
+offset_right = 353.0
+offset_bottom = 595.5
+theme_override_font_sizes/font_size = 54
+theme_override_styles/normal = SubResource("StyleBoxFlat_cp0ys")
+text = "OPTIONS
+"
+
+[node name="Full_name" type="Button" parent="Background" unique_id=1170306736]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 611.5
+offset_right = 353.0
+offset_bottom = 694.5
+theme_override_font_sizes/font_size = 54
+theme_override_styles/normal = SubResource("StyleBoxFlat_cp0ys")
+text = "FULL NAME"
+
+[node name="Full_name" type="Panel" parent="Background/Full_name" unique_id=1281655407]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 26.5
+offset_top = -622.0
+offset_right = 887.5
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dr3pg")
+
+[node name="Label" type="Label" parent="Background/Full_name/Full_name" unique_id=1731762951]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 868.0
+offset_bottom = 636.0
+theme_override_fonts/font = ExtResource("3_cp0ys")
+theme_override_font_sizes/font_size = 27
+text = "AN EXHILARATING GAMBLING REVENGE ADVENTURE IN A LAVISH CASINO AGAINST AN EVIL FRAUD JOKER WHO DEVIOUSLY SWINDLED US OUT OF OUR PRECIOUS MONEY AND STOLE A DIAMOND HE JUST SOLD US AND WHO ALSO HAS AN ENORMOUS ARMY OF LIVING ACES CASINO CHIPS AND DICES SEETHING WITH PURE RAGE AND READY TO DESTROY US THE ODDS ARE UNEVEN BECAUSE WE ONLY HAVE A GUN THAT SHOOTS MONEY AND OUR OWN SHEER LUCK CASINO BETS BLACKJACK RUSSIAN ROULETTE CASINO CHIPS DICES GAMBLING SLOTS CRIMINAL LIFE MAFIA CARDS EVIL PLANS JAIL JUDGEMENT MONEY AND POWER ROBBERY GUNS AND WEAPONS EPIC EXPLOSIONS DESTRUCTION MARVELOUS MAGNIFICENT MESMERIZING AWESOME WONDERFUL GREAT AMUSING ASTONISHING EXTRAORDINARY FANTASTIC EXQUISITE ENCHANTING BREATHTAKING PRODIGIOUS PHENOMENAL WONDROUS MIRACULOUS GLORIOUS AND SUPER COOL FIGHTING ROGUELIKE GAME"
+autowrap_mode = 3
+
+[node name="Button" type="Button" parent="Background/Full_name/Full_name" unique_id=1123599007]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -170.5
+offset_top = 248.5
+offset_right = 171.5
+offset_bottom = 314.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 42
+text = "BACK"
+
+[node name="Settings_menu" type="Panel" parent="Background" unique_id=143664525]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_oq5un")
+script = ExtResource("3_n45e2")
+
+[node name="Settings" type="Panel" parent="Background/Settings_menu" unique_id=27926103]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -318.0
+offset_top = -220.5
+offset_right = 318.0
+offset_bottom = 220.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Background/Settings_menu" unique_id=1680459222]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -245.0
+offset_top = -217.0
+offset_right = 245.0
+offset_bottom = -129.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "SETTINGS MENU"
+
+[node name="Label2" type="Label" parent="Background/Settings_menu" unique_id=2103336562]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 245.5
+offset_right = 472.0
+offset_bottom = 287.5
+theme_override_font_sizes/font_size = 30
+text = "MASTER"
+
+[node name="Label3" type="Label" parent="Background/Settings_menu" unique_id=1604324390]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 317.5
+offset_right = 450.0
+offset_bottom = 359.5
+theme_override_font_sizes/font_size = 30
+text = "MUSIC"
+
+[node name="Label4" type="Label" parent="Background/Settings_menu" unique_id=1221071644]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 389.0
+offset_right = 479.0
+offset_bottom = 431.0
+theme_override_font_sizes/font_size = 30
+text = "SOUNDS"
+
+[node name="Label5" type="Label" parent="Background/Settings_menu" unique_id=457294610]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 461.0
+offset_right = 538.0
+offset_bottom = 503.0
+theme_override_font_sizes/font_size = 30
+text = "FULLSCREEN"
+
+[node name="CheckButton" type="CheckButton" parent="Background/Settings_menu" unique_id=2064560839]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 461.5
+offset_right = 865.0
+offset_bottom = 485.5
+scale = Vector2(2, 2)
+
+[node name="Button" type="Button" parent="Background/Settings_menu" unique_id=1291686719]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -143.0
+offset_top = 172.0
+offset_right = 144.0
+offset_bottom = 211.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "BACK"
+
+[node name="HSlider" type="HSlider" parent="Background/Settings_menu" unique_id=696783556]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 257.0
+offset_right = 898.0
+offset_bottom = 282.0
+max_value = 1.0
+step = 0.01
+value = 0.6
+script = ExtResource("4_ce3w2")
+audio_bus_name = "Master"
+default_volume = 0.6
+
+[node name="HSlider2" type="HSlider" parent="Background/Settings_menu" unique_id=1515654492]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 330.0
+offset_right = 898.0
+offset_bottom = 355.0
+max_value = 1.0
+step = 0.01
+value = 0.5
+script = ExtResource("4_ce3w2")
+audio_bus_name = "Music"
+
+[node name="HSlider3" type="HSlider" parent="Background/Settings_menu" unique_id=1586609744]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 400.0
+offset_right = 898.0
+offset_bottom = 425.0
+max_value = 1.0
+step = 0.01
+value = 0.5
+script = ExtResource("4_ce3w2")
+audio_bus_name = "Sounds"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=529555138]
+stream = ExtResource("5_n45e2")
+volume_db = -15.0
+autoplay = true
+bus = &"Music"
+
+[node name="Hover" type="AudioStreamPlayer" parent="." unique_id=798621338]
+stream = ExtResource("6_opfnp")
+volume_db = -30.0
+max_polyphony = 3
+bus = &"Sounds"
+
+[connection signal="button_up" from="Background/Play" to="." method="_on_play_button_up"]
+[connection signal="mouse_entered" from="Background/Play" to="." method="_on_play_mouse_entered"]
+[connection signal="button_up" from="Background/Options" to="." method="_on_options_button_up"]
+[connection signal="mouse_entered" from="Background/Options" to="." method="_on_options_mouse_entered"]
+[connection signal="button_up" from="Background/Full_name" to="." method="_on_full_name_button_up"]
+[connection signal="mouse_entered" from="Background/Full_name" to="." method="_on_full_name_mouse_entered"]
+[connection signal="button_up" from="Background/Full_name/Full_name/Button" to="." method="_on_button_button_up"]
+[connection signal="toggled" from="Background/Settings_menu/CheckButton" to="Background/Settings_menu" method="_on_check_button_toggled"]
+[connection signal="button_up" from="Background/Settings_menu/Button" to="Background/Settings_menu" method="_on_button_button_up"]
+[connection signal="value_changed" from="Background/Settings_menu/HSlider" to="Background/Settings_menu/HSlider" method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="Background/Settings_menu/HSlider2" to="Background/Settings_menu/HSlider2" method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="Background/Settings_menu/HSlider3" to="Background/Settings_menu/HSlider3" method="_on_h_slider_value_changed"]
