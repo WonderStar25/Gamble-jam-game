@@ -69,5 +69,6 @@ script = ExtResource("1_tha8q")
 stream = ExtResource("2_xbe7i")
 volume_db = -13.0
 autoplay = true
+bus = &"Sounds"
 
 [connection signal="button_up" from="Button" to="Button" method="_on_button_up"]

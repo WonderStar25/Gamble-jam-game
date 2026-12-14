@@ -435,6 +435,7 @@ process_mode = 3
 stream = ExtResource("15_llc7a")
 volume_db = -30.0
 autoplay = true
+bus = &"Music"
 
 [node name="Boom" type="AudioStreamPlayer" parent="." unique_id=1943612282]
 stream = ExtResource("15_h1q7t")
@@ -445,6 +446,7 @@ bus = &"Sounds"
 stream = ExtResource("16_h1q7t")
 volume_db = -30.0
 max_polyphony = 10
+bus = &"Sounds"
 
 [connection signal="button_up" from="CanvasLayer/Control/Pause_menu/Pause/Button" to="CanvasLayer/Control/Pause_menu/Pause" method="_on_button_button_up"]
 [connection signal="button_up" from="CanvasLayer/Control/Pause_menu/Pause/Button2" to="CanvasLayer/Control/Pause_menu/Pause" method="_on_button_2_button_up"]
